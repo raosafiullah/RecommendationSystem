@@ -1,0 +1,18 @@
+# Qt / build output
+build*/
+debug/
+release/
+*.pro.user*
+Makefile*
+moc_*
+ui_*.h
+qrc_*
+*.o
+*.obj
+*.exe
+*.dll
+Executable/
+
+# local notes, not for GitHub
+REPORT_DRAFT.txt
+README_BUILD_STEPS.txt
