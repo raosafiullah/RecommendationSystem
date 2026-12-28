@@ -2,7 +2,7 @@
 
 A desktop GUI app that suggests activities based on your interests. It uses rule-based weighted scoring to imitate AI behaviour (no machine learning).
 
-**Author:** Muhammad Safi Ullah (26-SE-055), Software Engineering, UET Taxila
+**Author:** Muhammad Safi Ullah
 
 ## Features
 - 5 domains: Gaming, Movies, Learning, Fitness, Productivity
